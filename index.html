@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sujit Jha | Web Developer</title>
+
+<style>
+
+/* BASE */
+body{
+  margin:0;
+  font-family:Inter, Arial;
+  background:#f8fafc;
+  color:#111827;
+  scroll-behavior:smooth;
+}
+
+section{
+  padding:80px 10%;
+}
+
+/* NAV */
+nav{
+  position:sticky;
+  top:0;
+  background:white;
+  padding:15px 10%;
+  display:flex;
+  justify-content:space-between;
+  border-bottom:1px solid #e5e7eb;
+  z-index:100;
+}
+
+nav a{
+  margin-left:20px;
+  text-decoration:none;
+  color:#374151;
+}
+
+nav a:hover{
+  color:#2563eb;
+}
+
+/* HERO */
+.hero h1{
+  font-size:48px;
+}
+
+.hero p{
+  max-width:600px;
+  color:#6b7280;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:20px;
+  padding:12px 18px;
+  background:#2563eb;
+  color:white;
+  border-radius:8px;
+  text-decoration:none;
+}
+
+/* GRID */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:20px;
+}
+
+/* CARD */
+.card{
+  background:white;
+  border-radius:12px;
+  padding:20px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.06);
+  transition:0.3s;
+}
+
+.card:hover{
+  transform:translateY(-5px);
+}
+
+/* SERVICES */
+.service{
+  background:white;
+  padding:20px;
+  border-radius:12px;
+  box-shadow:0 8px 20px rgba(0,0,0,0.05);
+}
+
+/* SKILLS */
+.skills span{
+  display:inline-block;
+  margin:6px;
+  padding:8px 12px;
+  border:1px solid #e5e7eb;
+  border-radius:8px;
+  background:white;
+}
+
+/* CONTACT */
+.contact{
+  background:white;
+  text-align:center;
+  border-top:1px solid #e5e7eb;
+}
+.card a {
+    text-decoration: none;
+}
+.service p {
+    line-height: 1.5em;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <strong>Sujit Jha</strong>
+  <div>
+    <a href="#services">Services</a>
+    <a href="#skills">Skills</a>
+    <a href="#work">Work</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <h1>WordPress & Full Stack Developer</h1>
+  <p>
+    8+ years experience building fast, scalable and conversion-focused websites across multiple industries worldwide.
+  </p>
+  <a href="#work" class="btn">View My Work</a>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <h2>Services</h2>
+
+  <div class="grid">
+
+    <div class="service"><h3>WordPress Development</h3><p>Custom websites using Elementor & custom coding.</p></div>
+    <div class="service"><h3>WooCommerce Setup</h3><p>Full eCommerce store with payment & shipping setup.</p></div>
+    <div class="service"><h3>Landing Pages</h3><p>High-converting pages for ads and funnels.</p></div>
+    <div class="service"><h3>Speed Optimization</h3><p>Improve Core Web Vitals & loading speed.</p></div>
+    <div class="service"><h3>Website Migration</h3><p>Safe migration with zero downtime.</p></div>
+    <div class="service"><h3>Hosting Setup</h3><p>Domain, DNS, SSL & Cloudflare configuration.</p></div>
+    <div class="service"><h3>Bug Fixing</h3><p>Fix PHP, WordPress, CSS & JS issues.</p></div>
+    <div class="service"><h3>Maintenance</h3><p>Updates, backups & security.</p></div>
+
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Skills</h2>
+
+  <div class="skills">
+    <span>WordPress</span>
+    <span>Elementor</span>
+    <span>WooCommerce</span>
+    <span>PHP</span>
+    <span>JavaScript</span>
+    <span>HTML/CSS</span>
+    <span>Shopify</span>
+    <span>SEO</span>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="work">
+  <h2>All Live Projects</h2>
+
+  <div class="grid">
+
+    <div class="card"><h3>TAPMI</h3><a href="https://www.tapmi.edu.in/" target="_blank">Visit</a></div>
+    <div class="card"><h3>GTR Academy</h3><a href="https://gtracademy.org/" target="_blank">Visit</a></div>
+    <div class="card"><h3>DY Legal</h3><a href="https://dylegalconsultants.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>SocialCTR</h3><a href="https://socialctr.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>ARMS Communications</h3><a href="https://armscommunications.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>JDA Infra</h3><a href="https://jdainfra.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Birdnest Wholesale</h3><a href="https://birdnestwholesale.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Goa Surf</h3><a href="https://goasurfcommunity.in/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Green Bush Twins</h3><a href="https://greenbushtwins.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Axpats</h3><a href="https://axpats.ae/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Gemelli Medical</h3><a href="https://gemellimedicalcentre.ae/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Myo Medical</h3><a href="https://myomedicalcenter.ae/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Neustryd</h3><a href="https://neustryd.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>RoboEatz</h3><a href="https://roboeatz.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Al Ahli Medical</h3><a href="https://alahlimc.ae/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Bharat Arora</h3><a href="https://bharatarora.co.in/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Cutting Edge Ladies</h3><a href="https://cuttingedgeladies.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Carma Packs</h3><a href="https://carmapacks.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Cutting Edge Mens</h3><a href="https://cuttingedgemens.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Momentum Scale</h3><a href="https://momentumscale.de/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Benchmark Insurance</h3><a href="https://benchmarkinsurance.ca/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Benchmark Auto</h3><a href="https://www.benchmarkautocares.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>CERA Associates</h3><a href="https://ceraassociates.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Chicago Clubmakers</h3><a href="https://chicagoclubmakers.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Floor Studio</h3><a href="https://floorstudio.co.in/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Foresight Sports</h3><a href="https://foresightsports.ca/" target="_blank">Visit</a></div>
+    <div class="card"><h3>GBR Dubai</h3><a href="https://gbrdubai.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Bulbul</h3><a href="https://bulbulonthewing.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Kitchen Appeal</h3><a href="https://kitchenappeal.ca/" target="_blank">Visit</a></div>
+    <div class="card"><h3>InHome Safely</h3><a href="https://inhomesafely.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>My Travel VA</h3><a href="https://mytravelva.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Oronova Dental</h3><a href="https://oronovadentalcare.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Parkview Massage</h3><a href="https://parkviewmassage.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Ravi Sharma</h3><a href="https://ravisharmafinancials.com/" target="_blank">Visit</a></div>
+    <div class="card"><h3>Sarv Infoways</h3><a href="https://sarvinfoways.com/" target="_blank">Visit</a></div>
+
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Let’s Work Together</h2>
+  <p>Email: sujitjha57@gmail.com</p>
+  <a class="btn" href="https://www.upwork.com/freelancers/~010f7925e201026387" target="_blank">Hire Me</a>
+</section>
+
+</body>
+</html>
